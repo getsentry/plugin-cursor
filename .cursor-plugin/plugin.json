@@ -1,7 +1,7 @@
 {
   "name": "sentry",
   "description": "Sentry Plugin for Cursor to help with debugging including MCP and skill capabilities.",
-  "version": "1.4.7-dev.11.g307e9443",
+  "version": "1.4.7-dev.14.gabe60c2e",
   "author": {
     "name": "Sentry"
   },
